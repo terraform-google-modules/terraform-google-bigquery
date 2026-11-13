@@ -52,7 +52,7 @@ CALL `thelook.sp_bigqueryml_model`();
 
 /*
 SELECT *
-FROM ML.GENERATE_TEXT(
+FROM AI.GENERATE_TEXT(
   MODEL `${project_id}.${dataset_id}.${model_name}`,
   (
     with clusters AS(
@@ -77,13 +77,11 @@ FROM ML.GENERATE_TEXT(
     FROM
       clusters
   ),
-  -- See the BigQuery "Generate Text" docs to better understand how changing these inputs will impact your results: https://cloud.google.com/bigquery/docs/generate-text#generate_text
+  -- See the BigQuery "AI.GENERATE_TEXT" docs to better understand how changing these inputs will impact your results: https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-text
     STRUCT(
       800 AS max_output_tokens,
       0.8 AS temperature,
-      40 AS top_k,
-      0.8 AS top_p,
-      TRUE AS flatten_json_output
+      0.8 AS top_p
     )
   )
 ;
