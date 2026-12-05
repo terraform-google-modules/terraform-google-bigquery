@@ -63,7 +63,7 @@ locals {
 
 module "project" {
   source  = "terraform-google-modules/project-factory/google"
-  version = "~> 18.0"
+  version = "~> 18.4"
 
   name                    = "ci-bigquery"
   random_project_id       = "true"
@@ -77,7 +77,7 @@ module "project" {
 
 module "kms_keyring" {
   source  = "terraform-google-modules/kms/google"
-  version = "~> 3.0"
+  version = "~> 4.2"
 
   project_id      = module.project.project_id
   location        = "us"

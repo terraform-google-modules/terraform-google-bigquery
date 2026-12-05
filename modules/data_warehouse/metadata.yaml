@@ -161,9 +161,9 @@ spec:
       - source: hashicorp/archive
         version: ">= 2.4.2"
       - source: hashicorp/google
-        version: ">= 6.11, < 7"
+        version: ">= 6.11, < 9"
       - source: hashicorp/google-beta
-        version: ">= 6.11, < 7"
+        version: ">= 6.11, < 9"
       - source: hashicorp/http
         version: ">= 2"
       - source: hashicorp/local
