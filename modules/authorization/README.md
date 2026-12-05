@@ -17,7 +17,7 @@ Example:
 ```hcl
 module "dataset" {
   source = "terraform-google-modules/bigquery/google"
-  version = "~> 10.2"
+  version = "~> 10.3"
 
   dataset_id                  = "example_dataset"
   dataset_name                = "example_dataset"
