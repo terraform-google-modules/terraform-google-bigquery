@@ -14,4 +14,4 @@
 
 CREATE OR REPLACE MODEL `${project_id}.${dataset_id}.${model_name}`
 REMOTE WITH CONNECTION `${connection_id}`
-OPTIONS (ENDPOINT = 'gemini-3.8-flash');
+OPTIONS (ENDPOINT = 'https://aiplatform.googleapis.com/v1/projects/${project_id}/locations/global/publishers/google/models/gemini-3.8-flash');
