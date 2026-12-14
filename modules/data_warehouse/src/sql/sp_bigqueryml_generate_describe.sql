@@ -79,7 +79,7 @@ FROM AI.GENERATE_TEXT(
   ),
   -- See the BigQuery "AI.GENERATE_TEXT" docs to better understand how changing these inputs will impact your results: https://cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-text
     STRUCT(
-      800 AS max_output_tokens,
+      4096 AS max_output_tokens,
       0.8 AS temperature,
       0.8 AS top_p
     )
