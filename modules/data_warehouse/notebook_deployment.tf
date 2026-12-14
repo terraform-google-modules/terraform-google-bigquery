@@ -171,7 +171,7 @@ resource "google_cloudfunctions2_function" "notebook_deploy_function" {
   location    = var.region
   description = "A Cloud Function that deploys sample notebooks."
   build_config {
-    runtime     = "python310"
+    runtime     = "python312"
     entry_point = "run_it"
 
     source {
