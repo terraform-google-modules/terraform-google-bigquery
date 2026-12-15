@@ -2,7 +2,7 @@ module github.com/terraform-google-modules/terraform-google-bigquery/test/integr
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test v0.18.1
